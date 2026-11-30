@@ -1,5 +1,9 @@
 # Changelog
 
+## Nepublicat
+
+- Nou: „Importă CSV” în planul de comunicare — citește fișierul exportat de „Descarcă CSV” (antet opțional în orice limbă, separator `,` sau `;`, ghilimele RFC 4180, câmpuri cu linii noi), adaugă rândurile (maximum 200) fără a șterge nimic și scoate apostroful de protecție al formulelor. Texte în 8 limbi (cele neromâne asistate de AI). Test: tests/csv.test.mjs.
+
 ## 1.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
