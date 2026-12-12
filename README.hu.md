@@ -6,7 +6,7 @@ Hogyan érd el, hogy meghallgassanak — útmutató és eszközök a kommunikác
 
 **[Az alkalmazás megnyitása →](https://rezonanta.chiuta.ro/)**
 
-_Verzió: 1.2.4 · Utolsó frissítés: 2026-11-30_
+_Verzió: 1.2.5 · Utolsó frissítés: 2026-12-13_
 
 ## Funkciók
 

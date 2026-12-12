@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "rezonanta",
   "name": "REZONANȚA — Cum faci ca lumea să te asculte",
-  "version": "1.2.4",
-  "updated": "2026-11-30",
+  "version": "1.2.5",
+  "updated": "2026-12-13",
   "description": "REZONANȚA — ghid și instrumente offline pentru comunicare și media: mesaj, canale, comunicat de presă, interviu, claritate, plan, criză.",
   "egress": [],
   "permissions": [
@@ -14,8 +14,8 @@
   "storageKeys": [
     "rezonanta_v1"
   ],
-  "sizeBytes": 672489,
-  "sha256": "383647224cd1cc2287a688a6fb4c97ff286ea6e83e4cc1842a854fd6f7576732",
+  "sizeBytes": 673890,
+  "sha256": "61b33b76e2f8a8ce489727962d6fe9cb9592b98fdd087df6d960665b3723d9db",
   "csp": {
     "present": true,
     "directives": {

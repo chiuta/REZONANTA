@@ -6,7 +6,7 @@ Como fazer com que te ouçam — guia e ferramentas para comunicação e media. 
 
 **[Abrir a aplicação →](https://rezonanta.chiuta.ro/)**
 
-_Versão: 1.2.4 · Última atualização: 2026-11-30_
+_Versão: 1.2.5 · Última atualização: 2026-12-13_
 
 ## Funcionalidades
 

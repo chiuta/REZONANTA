@@ -6,7 +6,7 @@ Wie man Gehör findet — Leitfaden und Werkzeuge für Kommunikation und Medien.
 
 **[App öffnen →](https://rezonanta.chiuta.ro/)**
 
-_Version: 1.2.4 · Zuletzt aktualisiert: 2026-11-30_
+_Version: 1.2.5 · Zuletzt aktualisiert: 2026-12-13_
 
 ## Funktionen
 

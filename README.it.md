@@ -6,7 +6,7 @@ Come farsi ascoltare — guida e strumenti per comunicazione e media. Un solo fi
 
 **[Apri l’app →](https://rezonanta.chiuta.ro/)**
 
-_Versione: 1.2.4 · Ultimo aggiornamento: 2026-11-30_
+_Versione: 1.2.5 · Ultimo aggiornamento: 2026-12-13_
 
 ## Funzioni
 
