@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "rezonanta",
   "name": "REZONANȚA — Cum faci ca lumea să te asculte",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "updated": "2026-12-13",
   "description": "REZONANȚA — ghid și instrumente offline pentru comunicare și media: mesaj, canale, comunicat de presă, interviu, claritate, plan, criză.",
   "egress": [],
@@ -14,20 +14,22 @@
   "storageKeys": [
     "rezonanta_v1"
   ],
-  "sizeBytes": 673890,
-  "sha256": "61b33b76e2f8a8ce489727962d6fe9cb9592b98fdd087df6d960665b3723d9db",
+  "sizeBytes": 674298,
+  "sha256": "5155fe8d1e8baed18606c57962679bfff4f0be88fac27ed16937397920b7a566",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×5",
-      "img-src": "data:",
+      "script-src": "sha256×6",
+      "img-src": "'self' data:",
       "base-uri": "'none'",
       "form-action": "'none'",
       "frame-src": "'none'",
       "object-src": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'",
+      "worker-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -46,8 +48,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",

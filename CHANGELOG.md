@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.6 — 2026-12-13
+
+- PWA: adăugate `manifest.webmanifest`, legătura din `index.html`, `sw.js` (învelișul aplicației se păstrează în memorie; funcționează offline după prima încărcare) și înregistrarea lui; CSP extins cu `manifest-src 'self'`, `worker-src 'self'` și hash-ul scriptului de înregistrare. Pictograma `icon.svg` este extrasă din pictograma SVG deja existentă în pagină (nu e una nouă); lipsesc pictogramele PNG 192/512, deci instalarea pe unele platforme (în special iOS) poate folosi o captură a paginii.
+
 ## 1.2.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii adusă la 110–160 de caractere unde era cazul.
