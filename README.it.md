@@ -6,13 +6,14 @@ Come farsi ascoltare — guida e strumenti per comunicazione e media. Un solo fi
 
 **[Apri l’app →](https://rezonanta.chiuta.ro/)**
 
-_Versione: 1.2.5 · Ultimo aggiornamento: 2026-12-13_
+_Versione: 1.3.0 · Ultimo aggiornamento: 2026-12-13_
 
 ## Funzioni
 
 - 12 principi per farsi ascoltare, ciascuno con un test pratico.
 - Casa del messaggio, consigliere di canali e generatore di comunicati stampa.
 - Scheda d’intervista, analizzatore di chiarezza, piano di comunicazione modificabile (esportazione testo/CSV) e passi della prima ora di crisi.
+- Analizzatore di chiarezza: `Ctrl+Invio` avvia l'analisi e un pulsante copia il riepilogo (punteggio, verdetto, statistiche, consigli) nella lingua scelta.
 - Tutto resta nel browser; esportazione e importazione JSON.
 
 ## Utilizzo

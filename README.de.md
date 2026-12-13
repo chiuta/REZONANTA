@@ -6,13 +6,14 @@ Wie man Gehör findet — Leitfaden und Werkzeuge für Kommunikation und Medien.
 
 **[App öffnen →](https://rezonanta.chiuta.ro/)**
 
-_Version: 1.2.5 · Zuletzt aktualisiert: 2026-12-13_
+_Version: 1.3.0 · Zuletzt aktualisiert: 2026-12-13_
 
 ## Funktionen
 
 - 12 Prinzipien, um Gehör zu finden, jeweils mit einem Praxistest.
 - Botschaftshaus, Kanalempfehlung und Pressemitteilungs-Generator.
 - Interviewbogen, Klarheitsanalyse, bearbeitbarer Kommunikationsplan (Text-/CSV-Export) und Schritte der ersten Krisenstunde.
+- Klarheitsanalyse: `Strg+Enter` startet die Analyse, und eine Schaltfläche kopiert die Zusammenfassung (Punktzahl, Urteil, Statistik, Tipps) in der gewählten Sprache.
 - Alles bleibt im Browser; JSON-Export und -Import.
 
 ## Nutzung

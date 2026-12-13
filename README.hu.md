@@ -6,13 +6,14 @@ Hogyan érd el, hogy meghallgassanak — útmutató és eszközök a kommunikác
 
 **[Az alkalmazás megnyitása →](https://rezonanta.chiuta.ro/)**
 
-_Verzió: 1.2.5 · Utolsó frissítés: 2026-12-13_
+_Verzió: 1.3.0 · Utolsó frissítés: 2026-12-13_
 
 ## Funkciók
 
 - 12 alapelv a meghallgatáshoz, mindegyikhez gyakorlati teszttel.
 - Üzenetház, csatornaajánló és sajtóközlemény-generátor.
 - Interjúlap, érthetőségelemző, szerkeszthető kommunikációs terv (szöveg/CSV-export) és a válság első órájának lépései.
+- Érthetőség-elemző: a `Ctrl+Enter` elindítja az elemzést, egy gomb pedig a választott nyelven másolja az összegzést (pontszám, értékelés, statisztika, tippek).
 - Minden a böngészőben marad; JSON-export és -import.
 
 ## Használat

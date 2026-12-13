@@ -6,13 +6,14 @@ Cómo lograr que te escuchen — guía y herramientas para comunicación y medio
 
 **[Abrir la aplicación →](https://rezonanta.chiuta.ro/)**
 
-_Versión: 1.2.5 · Última actualización: 2026-12-13_
+_Versión: 1.3.0 · Última actualización: 2026-12-13_
 
 ## Funciones
 
 - 12 principios para que te escuchen, cada uno con una prueba práctica.
 - Casa del mensaje, recomendador de canales y generador de comunicados de prensa.
 - Ficha de entrevista, analizador de claridad, plan de comunicación editable (exportación texto/CSV) y pasos de la primera hora de crisis.
+- Analizador de claridad: `Ctrl+Intro` inicia el análisis y un botón copia el resumen (puntuación, veredicto, estadísticas, consejos) en el idioma elegido.
 - Todo se queda en el navegador; exportación e importación JSON.
 
 ## Uso

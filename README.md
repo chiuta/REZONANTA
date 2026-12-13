@@ -6,13 +6,14 @@ How to make people listen — a guide and tools for communication and media. One
 
 **[Open the app →](https://rezonanta.chiuta.ro/)**
 
-_Version: 1.2.5 · Last updated: 2026-12-13_
+_Version: 1.3.0 · Last updated: 2026-12-13_
 
 ## Features
 
 - 12 principles for being listened to, each with a practical test.
 - Message house, channel recommender and press-release generator.
 - Interview sheet, clarity analyser, editable communication plan (text/CSV export) and first-hour crisis steps.
+- Clarity analyser: `Ctrl+Enter` runs the analysis and one button copies the summary (score, verdict, statistics, tips) in the chosen language.
 - Everything stays in the browser; JSON export and import.
 
 ## Usage

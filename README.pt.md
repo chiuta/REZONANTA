@@ -6,13 +6,14 @@ Como fazer com que te ouçam — guia e ferramentas para comunicação e media. 
 
 **[Abrir a aplicação →](https://rezonanta.chiuta.ro/)**
 
-_Versão: 1.2.5 · Última atualização: 2026-12-13_
+_Versão: 1.3.0 · Última atualização: 2026-12-13_
 
 ## Funcionalidades
 
 - 12 princípios para que te ouçam, cada um com um teste prático.
 - Casa da mensagem, recomendador de canais e gerador de comunicados de imprensa.
 - Ficha de entrevista, analisador de clareza, plano de comunicação editável (exportação texto/CSV) e passos da primeira hora de crise.
+- Analisador de clareza: `Ctrl+Enter` inicia a análise e um botão copia o resumo (pontuação, veredicto, estatísticas, conselhos) no idioma escolhido.
 - Tudo fica no navegador; exportação e importação JSON.
 
 ## Utilização

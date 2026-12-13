@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-_Versiune: 1.2.5 · Ultima actualizare: 2026-12-13_
+_Versiune: 1.3.0 · Ultima actualizare: 2026-12-13_
 
 **Cum faci ca lumea să te asculte — ghid și instrumente pentru comunicare și media.**
 
@@ -26,6 +26,7 @@ O aplicație dintr-un singur fișier HTML, cu interfața în 8 limbi (română, 
 - Deschide `index.html` în orice browser modern (telefon, tabletă sau calculator), sau folosește versiunea publicată prin GitHub Pages.
 - Interfața se adaptează la trei formate: bară de secțiuni derulabilă pe telefon și tabletă, meniu lateral pe desktop.
 - Tema deschisă sau întunecată urmează setarea sistemului.
+- Analizorul de claritate: `Ctrl+Enter` pornește analiza, iar un buton copiază rezumatul (scor, verdict, statistici, sfaturi) în limba aleasă.
 - Butonul „Încarcă un exemplu” din Mesaj, Comunicat și Interviu umple câmpurile cu un caz fictiv.
 
 ## Date și confidențialitate

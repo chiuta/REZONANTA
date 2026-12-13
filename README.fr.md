@@ -6,13 +6,14 @@ Comment se faire écouter — guide et outils pour la communication et les médi
 
 **[Ouvrir l’application →](https://rezonanta.chiuta.ro/)**
 
-_Version : 1.2.5 · Dernière mise à jour : 2026-12-13_
+_Version : 1.3.0 · Dernière mise à jour : 2026-12-13_
 
 ## Fonctionnalités
 
 - 12 principes pour se faire écouter, chacun avec un test pratique.
 - Maison du message, recommandation de canaux et générateur de communiqué de presse.
 - Fiche d’interview, analyseur de clarté, plan de communication modifiable (export texte/CSV) et étapes de la première heure de crise.
+- Analyseur de clarté : `Ctrl+Entrée` lance l'analyse et un bouton copie le résumé (score, verdict, statistiques, conseils) dans la langue choisie.
 - Tout reste dans le navigateur ; export et import JSON.
 
 ## Utilisation

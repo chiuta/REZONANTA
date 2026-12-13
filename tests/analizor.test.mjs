@@ -1,0 +1,22 @@
+// Analizorul de claritate: Ctrl+Enter, butonul „Copiază rezumatul” (în limba aleasă), paritate chei noi în 7 limbi. Rulare: PW_ROOT=…/package.json node tests/analizor.test.mjs
+import fs from "node:fs"; import path from "node:path"; import {fileURLToPath} from "node:url"; import {createRequire} from "node:module";
+const require = createRequire(process.env.PW_ROOT || import.meta.url); const {chromium} = require("playwright");
+const DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), ".."); const FILE = "file://" + path.join(DIR, "index.html");
+let ok = 0, bad = 0; const check = (n, c, x) => { if (c) { ok++; console.log("  ok   " + n); } else { bad++; console.log("  FAIL " + n + (x !== undefined ? "  -> " + JSON.stringify(x) : "")); } };
+const html = fs.readFileSync(path.join(DIR, "index.html"), "utf8");
+const I = JSON.parse(html.split("\n").find(l => l.startsWith("const I18N=")).slice(11, -1));
+for (const k of ["Copiază rezumatul", "Ctrl+Enter analizează textul"]) check("i18n: «" + k + "» are 7 traduceri nevide", Array.isArray(I.e[k]) && I.e[k].length === I.o.length && I.e[k].every(v => v && v.trim()), I.e[k]);
+const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ["--no-sandbox"]});
+const ctx = await b.newContext({viewport: {width: 1100, height: 900}, serviceWorkers: "block", permissions: ["clipboard-read", "clipboard-write"]}); const net = [];
+await ctx.route(/^https?:/, r => { net.push(r.request().url()); r.abort(); });
+const p = await ctx.newPage(); const errs = []; p.on("pageerror", e => errs.push(e.message));
+await p.goto(FILE); await p.waitForTimeout(900);
+await p.click("#t-txt"); await p.fill("#txt", "În vederea realizării obiectivelor, a fost realizat un plan. Anul trecut, 8 din 10 dosare au fost aprobate din prima!");
+await p.focus("#txt"); await p.keyboard.press("Control+Enter"); await p.waitForTimeout(300);
+check("Ctrl+Enter pornește analiza", await p.isVisible("#txtCopy"));
+await p.click("#txtCopy"); await p.waitForTimeout(300);
+const clip = await p.evaluate(() => navigator.clipboard.readText());
+check("rezumatul copiat conține scorul și sfaturile", /\/ 100/.test(clip) && /^- /m.test(clip), clip);
+await p.fill("#txt", ""); await p.fill("#txt", "Fixed. Another short sentence here, with 3 numbers 1 2 3.");
+check("fără cereri de rețea", net.length === 0, net); check("fără erori JS", errs.length === 0, errs);
+await b.close(); console.log(`\n${ok} reușite, ${bad} eșuate`); process.exit(bad ? 1 : 0);

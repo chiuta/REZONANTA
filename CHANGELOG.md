@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0 — 2026-12-13
+
+Analizorul de claritate: scurtătura Ctrl+Enter și butonul „Copiază rezumatul” (text în limba aleasă, 7 traduceri noi); test nou `tests/analizor.test.mjs`.
+
 ## 1.2.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii adusă la 110–160 de caractere unde era cazul.
