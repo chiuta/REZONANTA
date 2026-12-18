@@ -8,14 +8,15 @@
   "egress": [],
   "permissions": [
     "clipboard",
+    "serviceWorker",
     "localStorage",
     "WebGL"
   ],
   "storageKeys": [
     "rezonanta_v1"
   ],
-  "sizeBytes": 674298,
-  "sha256": "5155fe8d1e8baed18606c57962679bfff4f0be88fac27ed16937397920b7a566",
+  "sizeBytes": 703905,
+  "sha256": "0442bd702cb5b48176ee9b01d8b18bbb88e4a5aac03eeb419bbe663d96238daa",
   "csp": {
     "present": true,
     "directives": {
@@ -27,9 +28,9 @@
       "form-action": "'none'",
       "frame-src": "'none'",
       "object-src": "'none'",
-      "upgrade-insecure-requests": "''",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -59,11 +60,12 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -72,8 +74,20 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 32,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
