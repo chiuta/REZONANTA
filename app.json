@@ -15,14 +15,14 @@
   "storageKeys": [
     "rezonanta_v1"
   ],
-  "sizeBytes": 705520,
-  "sha256": "0b5e21f564e433e1b2da4621e002e827b7cf9d2a78b10fcf14ce8294667a49d5",
+  "sizeBytes": 707958,
+  "sha256": "a2174f02f9c78314a976e7c23e49758d870a465a9afc7d03913abc2615988e9d",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "img-src": "'self' data:",
       "base-uri": "'none'",
       "form-action": "'none'",
