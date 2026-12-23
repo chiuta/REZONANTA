@@ -15,8 +15,8 @@
   "storageKeys": [
     "rezonanta_v1"
   ],
-  "sizeBytes": 707958,
-  "sha256": "a2174f02f9c78314a976e7c23e49758d870a465a9afc7d03913abc2615988e9d",
+  "sizeBytes": 707951,
+  "sha256": "6c3cdf14b4169765e91cab0d8283fce8124bd9dbb971ed3a5506c238dc762d3d",
   "csp": {
     "present": true,
     "directives": {
