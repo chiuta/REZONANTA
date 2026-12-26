@@ -6,7 +6,7 @@ How to make people listen — a guide and tools for communication and media. One
 
 **[Open the app →](https://rezonanta.chiuta.ro/)**
 
-_Version: 1.2.5 · Last updated: 2026-12-13_
+_Version: 1.3.0 · Last updated: 2026-12-26_
 
 ## Features
 
