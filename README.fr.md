@@ -6,7 +6,7 @@ Comment se faire écouter — guide et outils pour la communication et les médi
 
 **[Ouvrir l’application →](https://rezonanta.chiuta.ro/)**
 
-_Version : 1.3.0 · Dernière mise à jour : 2026-12-26_
+_Version : 1.3.1 · Dernière mise à jour : 2026-12-27_
 
 ## Fonctionnalités
 

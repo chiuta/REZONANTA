@@ -6,7 +6,7 @@ Cómo lograr que te escuchen — guía y herramientas para comunicación y medio
 
 **[Abrir la aplicación →](https://rezonanta.chiuta.ro/)**
 
-_Versión: 1.3.0 · Última actualización: 2026-12-26_
+_Versión: 1.3.1 · Última actualización: 2026-12-27_
 
 ## Funciones
 
