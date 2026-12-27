@@ -32,7 +32,7 @@ async function run(L, sw) {
   const scan = async (tag) => {
     const arr = await p.evaluate(() => { const o = []; const A = ["placeholder", "aria-label", "title", "alt", "data-l"];
       const w = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT); let n = w.currentNode;
-      while (n) { if (n.nodeType === 3) { const pn = n.parentNode.nodeName; if (!["SCRIPT", "STYLE", "TEXTAREA", "NOSCRIPT"].includes(pn) && !n.parentNode.closest("[data-notr],noscript")) { const t = n.data.trim(); if (t) o.push(t); } }
+      while (n) { if (n.nodeType === 3) { const pn = n.parentNode.nodeName; if (!["SCRIPT", "STYLE", "TEXTAREA", "NOSCRIPT"].includes(pn) && !n.parentNode.closest("[data-notr]:not(pre.out),noscript")) { const t = n.data.trim(); if (t) o.push(t); } }
         else if (n.nodeType === 1 && !n.closest("[data-notr],noscript")) { for (const a of A) { const v = n.getAttribute(a); if (v && v.trim()) o.push(v.trim()); }
           if (["INPUT", "TEXTAREA"].includes(n.nodeName) && n.value && n.type !== "checkbox" && n.type !== "file") o.push(n.value); } n = w.nextNode(); }
       return o; });

@@ -62,6 +62,13 @@ async function open(w = 1100) {
   check("prototype pollution: Object.prototype.x nedefinit", await p.evaluate(() => ({}).x === undefined));
   await ctx.close();
 }
+{ // «+ Rând»: celule goale
+  const {ctx, p} = await open();
+  await p.evaluate(() => { location.hash = "plan"; }); await p.waitForTimeout(200);
+  await p.click("#planAdd");
+  check("+ Rând: toate celulele sunt goale", await p.evaluate(() => { const a = [...document.querySelectorAll("#planT textarea")]; return a.length === 6 && a.every((t) => t.value === ""); }));
+  await ctx.close();
+}
 { // 360 px: fără defilare orizontală
   const {ctx, p} = await open(360);
   check("360 px: fără defilare orizontală a paginii", await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
